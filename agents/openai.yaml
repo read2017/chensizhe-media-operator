@@ -1,0 +1,6 @@
+interface:
+  display_name: "沉思哲自媒体运营"
+  short_description: "维护沉思哲账号选题、文稿、热点与复盘流程"
+  default_prompt: "Use $chensizhe-media-operator to generate today’s topics and maintain my media content files."
+policy:
+  allow_implicit_invocation: true
